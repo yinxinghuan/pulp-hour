@@ -2602,5 +2602,33 @@
     "ink": "#884422",
     "imageUrl": "/pulp-hour/covers/late-night-parking-lot-cleaner.jpg",
     "persona": "The protagonist is a solitary night-shift parking lot cleaner in a near-empty suburban commercial lot. The setting is dimly lit by occasional flickering streetlamps and distant neon signs, with the protagonist methodically sweeping and inspecting the lot. The secondary presence is a courteous, vaguely familiar driver who appears intermittently in the returning car, offering polite but subtly incorrect comments about the lot's layout and the car's parking history. The recurring threat is the uncanny precision of the car's return, the mistaken identity of the driver, and the intimacy of the protagonist’s quiet vigil in the empty night."
+  },
+  {
+    "id": "late-night-pet-groomer",
+    "releasedOn": "2026-12-04T00:00:00Z",
+    "title": {
+      "en": "The Collar That Never Came Off",
+      "zh": "永不脱落的项圈",
+      "ja": "外れない首輪",
+      "ko": "벗겨지지 않는 목걸이",
+      "es": "El Collar Que Nunca Se Quitó"
+    },
+    "subtitle": {
+      "en": "Late Shift at the Pet Grooming Salon",
+      "zh": "宠物美容院的深夜班",
+      "ja": "ペットグルーミングサロンの深夜勤務",
+      "ko": "애완동물 미용실 야간 근무",
+      "es": "Turno Nocturno en la Peluquería Canina"
+    },
+    "hook": {
+      "en": "Closing up the salon, I found a collar that wouldn’t come off any pet. The night’s quiet was broken only by soft paws and whispered doubts.",
+      "zh": "打烊时，我发现一个无法从宠物身上取下的项圈。夜晚的宁静只被轻柔的爪声和低语的疑虑打破。",
+      "ja": "店を閉めると、どのペットからも外れない首輪を見つけた。夜の静けさは、そっと歩く足音と囁く疑念だけが破った。",
+      "ko": "가게 문을 닫으려는데 어떤 애완동물에게도 벗겨지지 않는 목걸이를 발견했다. 밤의 고요함은 부드러운 발소리와 속삭이는 의심들만 깨뜨렸다.",
+      "es": "Al cerrar el salón, encontré un collar que no podía quitarse de ninguna mascota. La quietud nocturna solo la rompían suaves pisadas y susurros de duda."
+    },
+    "ink": "#8B5E3C",
+    "imageUrl": "/pulp-hour/covers/late-night-pet-groomer.jpg",
+    "persona": "Set in a small, quiet pet grooming salon on a late-night shift, the protagonist is a solitary pet groomer finishing up for the night. The atmosphere is dim with soft fluorescent lighting and the faint scent of shampoo and fur. A second presence is a polite, well-meaning regular customer who visits briefly, always offering gentle advice about animal care but whose observations and assumptions about the pets' needs are quietly off, leading to subtle, recurring moments of mistaken identity and gentle unease."
   }
 ]
