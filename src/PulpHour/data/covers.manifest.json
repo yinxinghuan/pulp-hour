@@ -2630,5 +2630,33 @@
     "ink": "#8B5E3C",
     "imageUrl": "/pulp-hour/covers/late-night-pet-groomer.jpg",
     "persona": "Set in a small, quiet pet grooming salon on a late-night shift, the protagonist is a solitary pet groomer finishing up for the night. The atmosphere is dim with soft fluorescent lighting and the faint scent of shampoo and fur. A second presence is a polite, well-meaning regular customer who visits briefly, always offering gentle advice about animal care but whose observations and assumptions about the pets' needs are quietly off, leading to subtle, recurring moments of mistaken identity and gentle unease."
+  },
+  {
+    "id": "late-night-newspaper-pressman",
+    "releasedOn": "2026-12-06T00:00:00Z",
+    "title": {
+      "en": "The Press That Printed Yesterday’s Tomorrow",
+      "zh": "印刷昨日未来的报纸机",
+      "ja": "昨日の明日を印刷するプレス機",
+      "ko": "어제의 내일을 인쇄한 기계",
+      "es": "La Prensa Que Imprimió El Mañana De Ayer"
+    },
+    "subtitle": {
+      "en": "Midnight Shift at the City Printing Plant",
+      "zh": "市印刷厂午夜班",
+      "ja": "市の印刷工場・深夜勤務",
+      "ko": "도시 인쇄소의 심야 근무",
+      "es": "Turno de Medianoche en la Imprenta"
+    },
+    "hook": {
+      "en": "I run the presses alone after midnight, but tonight the pages roll out with stories that haven’t happened yet.",
+      "zh": "午夜后我独自操控印刷机，今晚却印出了未发生的故事。",
+      "ja": "真夜中に一人でプレスを回すが、今夜はまだ起きていない話が刷り出された。",
+      "ko": "나는 자정 이후 혼자 인쇄기를 돌리는데, 오늘 밤은 아직 일어나지 않은 이야기가 인쇄되었다.",
+      "es": "Trabajo solo después de medianoche, pero esta noche las páginas salen con historias que aún no han ocurrido."
+    },
+    "ink": "#3A1F1F",
+    "imageUrl": "/pulp-hour/covers/late-night-newspaper-pressman.jpg",
+    "persona": "Set in a near-past American city’s printing plant during the quiet late-night shift, the protagonist is a solitary press operator responsible for running the massive, humming newspaper presses. The atmosphere is thick with ink and the rhythmic clatter of machinery. The second presence is a courteous supervisor who casually remarks on the unusual timing of certain stories appearing in the paper, gently suggesting the press might be printing the future. The threat is subtle and precise: the uncanny recurrence of news that predates reality, inviting the protagonist to question time and identity through the mechanical intimacy of the press."
   }
 ]
