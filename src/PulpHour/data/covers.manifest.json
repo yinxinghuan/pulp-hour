@@ -2658,5 +2658,33 @@
     "ink": "#3A1F1F",
     "imageUrl": "/pulp-hour/covers/late-night-newspaper-pressman.jpg",
     "persona": "Set in a near-past American city’s printing plant during the quiet late-night shift, the protagonist is a solitary press operator responsible for running the massive, humming newspaper presses. The atmosphere is thick with ink and the rhythmic clatter of machinery. The second presence is a courteous supervisor who casually remarks on the unusual timing of certain stories appearing in the paper, gently suggesting the press might be printing the future. The threat is subtle and precise: the uncanny recurrence of news that predates reality, inviting the protagonist to question time and identity through the mechanical intimacy of the press."
+  },
+  {
+    "id": "late-night-deli-cleaner",
+    "releasedOn": "2026-12-08T00:00:00Z",
+    "title": {
+      "en": "The Mop That Moved On Its Own",
+      "zh": "自行移动的拖把",
+      "ja": "勝手に動くモップ",
+      "ko": "혼자 움직이는 대걸레",
+      "es": "El trapeador que se movía solo"
+    },
+    "subtitle": {
+      "en": "Late Shift at the City Deli",
+      "zh": "城市熟食店的深夜班",
+      "ja": "街のデリの深夜勤務",
+      "ko": "도시 델리의 심야 근무",
+      "es": "Turno nocturno en la charcutería"
+    },
+    "hook": {
+      "en": "Cleaning alone after closing, I noticed the mop's shadow lingered longer than me.",
+      "zh": "关门后独自打扫，我发现拖把的影子比我停留得更久。",
+      "ja": "閉店後、一人で掃除していると、モップの影が自分より長く残っていた。",
+      "ko": "문 닫고 혼자 청소할 때, 대걸레 그림자가 나보다 오래 머물렀다.",
+      "es": "Limpiando solo después de cerrar, noté que la sombra del trapeador duraba más que yo."
+    },
+    "ink": "#BF6F4B",
+    "imageUrl": "/pulp-hour/covers/late-night-deli-cleaner.jpg",
+    "persona": "The protagonist works the quiet late-night cleaning shift at a small city deli. Under harsh fluorescent lights and the fading scent of smoked meats, they navigate aisles and counters alone. A courteous cleaning supervisor occasionally radios in with gentle reminders, but some equipment seems to resist tidy order. The threat is the subtle, precise recurrence of misplaced tools and shifting shadows that unsettle the mind, blurring the line between fatigue and something quietly wrong in the empty store."
   }
 ]
