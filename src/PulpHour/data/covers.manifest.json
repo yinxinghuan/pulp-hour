@@ -2714,5 +2714,33 @@
     "ink": "#4A6D42",
     "imageUrl": "/pulp-hour/covers/late-night-urban-park-cryptobotanist.jpg",
     "persona": "The setting is a modest urban park greenhouse during a late-night shift. The protagonist is a cryptobotanist, a caretaker of rare and unusual plants, working alone under dim grow lights. The tone is quiet, intimate, and slightly uncanny, as the protagonist encounters a plant that seems to defy natural cycles, never releasing its soil and seeming almost sentient. A courteous, softly spoken park ranger occasionally visits, offering explanations that feel plausible but subtly misaligned with reality, deepening the protagonist's unease. The threat is precision and recurrence — the plant’s quiet persistence, the unchanging soil, and the subtle wrongness in the ambient sounds and shadows."
+  },
+  {
+    "id": "late-night-dry-cleaner-pressman",
+    "releasedOn": "2026-12-12T00:00:00Z",
+    "title": {
+      "en": "The Press That Never Stopped",
+      "zh": "永不停歇的熨斗机",
+      "ja": "止まらないプレス機",
+      "ko": "멈추지 않는 다리미 기계",
+      "es": "La Prensa Que Nunca Paró"
+    },
+    "subtitle": {
+      "en": "Late Shift at the Dry Cleaner’s Press Station",
+      "zh": "干洗店熨烫台的深夜班",
+      "ja": "深夜のクリーニング店プレス台",
+      "ko": "심야 드라이클리닝 프레스 작업장",
+      "es": "Turno nocturno en la plancha de tintorería"
+    },
+    "hook": {
+      "en": "The press kept running, even when I wasn’t there. And the shirts I pressed came out folded wrong—every single time.",
+      "zh": "熨斗机不停运转，即使我离开了。每件衬衫熨烫后都折叠错了——一次不漏。",
+      "ja": "私がいなくてもプレス機は動き続けた。プレスしたシャツはすべて、毎回折り目が違っていた。",
+      "ko": "내가 없는데도 다리미 기계는 멈추지 않았다. 내가 다린 셔츠들은 매번 접힌 모양이 달랐다.",
+      "es": "La prensa seguía funcionando aunque yo no estuviera. Y las camisas que planchaba siempre salían dobladas mal, cada vez."
+    },
+    "ink": "#9B6B45",
+    "imageUrl": "/pulp-hour/covers/late-night-dry-cleaner-pressman.jpg",
+    "persona": "You are a late-night dry cleaner’s pressman, alone in a small suburban shop’s pressing station. The fluorescent lights hum overhead. Your job is precise: steam, press, fold. But lately, the press cycles on its own when you step away, and the shirts come out folded in wrong patterns—subtle but unmistakable. A courteous coworker from the day shift offers gentle advice, but their assumptions about the cause quietly miss the mark. The threat is the uncanny recurrence of these small disruptions—a quiet, intimate puzzle unfolding in the steam and fabric folds."
   }
 ]
