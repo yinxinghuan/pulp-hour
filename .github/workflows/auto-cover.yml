@@ -1,13 +1,8 @@
 name: Auto Cover Drop
 
-# Every 2 days at 00:05 UTC. GitHub cron is "best-effort" — high-load
-# windows may delay by 5-15 minutes, which is fine for a 2-day cadence.
-#
-# Also exposed via workflow_dispatch so you can hand-trigger a drop from
-# the Actions tab when iterating or testing.
+# Automatic publication is paused at the owner's request.
+# Manual workflow_dispatch remains available.
 on:
-  schedule:
-    - cron: '5 0 */2 * *'
   workflow_dispatch:
 
 permissions:
